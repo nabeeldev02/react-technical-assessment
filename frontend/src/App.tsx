@@ -96,6 +96,7 @@ function App() {
         </CartProvider>
       </AuthProvider>
     </Router>
+    </ErrorBoundary>
   );
 }
 
